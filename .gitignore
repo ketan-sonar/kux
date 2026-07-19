@@ -1,3 +1,2 @@
 build/
-*.o
-iso/boot/kernel.bin
+iso/boot/kux.bin
